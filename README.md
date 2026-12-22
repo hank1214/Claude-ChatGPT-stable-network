@@ -153,6 +153,15 @@ rules:
 - [WebRTC 泄露检测与解决：Chrome、Edge、Firefox 怎么防止真实 IP 暴露](guides/webrtc-xielou-jiance.md) · [完整版](https://m.mingfeng-mall.xyz/guide/webrtc-xielou-jiance.html)
 - [静态住宅 IP 是什么？和动态住宅 IP、代理 IP、机场节点的区别，AI 用户怎么选](guides/jingtai-zhuzhai-ip-ai.md) · [完整版](https://m.mingfeng-mall.xyz/guide/jingtai-zhuzhai-ip-ai.html)
 - [家宽机场、纯净 IP 机场、原生 IP 机场是什么？2026 年 AI 用户选购清单](guides/jiakuan-jichang-chunjing-ip.md) · [完整版](https://m.mingfeng-mall.xyz/guide/jiakuan-jichang-chunjing-ip.html)
+- [Codex 下载安装与使用教程：官网入口、CLI / 桌面 App / VS Code 插件，国内网络怎么设置](guides/codex-xiazai-anzhuang-jiaocheng.md) · [完整版](https://m.mingfeng-mall.xyz/guide/codex-xiazai-anzhuang-jiaocheng.html)
+- [Gemini 官网入口在哪？网页版、手机 App 下载、AI Studio 区别，国内怎么访问](guides/gemini-guanwang-rukou-xiazai.md) · [完整版](https://m.mingfeng-mall.xyz/guide/gemini-guanwang-rukou-xiazai.html)
+- [Gemini CLI 安装教程：npm 一行命令安装、Google 账号登录、API Key 配置与国内代理设置](guides/gemini-cli-anzhuang-jiaocheng.md) · [完整版](https://m.mingfeng-mall.xyz/guide/gemini-cli-anzhuang-jiaocheng.html)
+- [Claude 官网入口在哪？克劳德 AI 网页版、桌面端、手机 App 和 Claude Code 怎么选](guides/claude-guanwang-rukou.md) · [完整版](https://m.mingfeng-mall.xyz/guide/claude-guanwang-rukou.html)
+- [Claude 账号被封、提示「Your account is on hold」怎么办？提示含义、申诉步骤与防封清单](guides/claude-zhanghao-on-hold-shensu.md) · [完整版](https://m.mingfeng-mall.xyz/guide/claude-zhanghao-on-hold-shensu.html)
+- [ChatGPT 官网入口在哪？chatgpt.com 网页版、电脑客户端、手机 App 下载与镜像站分辨](guides/chatgpt-guanwang-rukou.md) · [完整版](https://m.mingfeng-mall.xyz/guide/chatgpt-guanwang-rukou.html)
+- [2027 年稳定机场推荐：什么样的机场才算稳定？6 个硬指标与一周实测方法](guides/wending-jichang-tuijian-2027.md) · [完整版](https://m.mingfeng-mall.xyz/guide/wending-jichang-tuijian-2027.html)
+- [Clash for Windows 停更了还能用吗？替代客户端推荐与订阅迁移教程（Clash Verge Rev / FlClash / v2rayN）](guides/clash-for-windows-tingeng-tihuan.md) · [完整版](https://m.mingfeng-mall.xyz/guide/clash-for-windows-tingeng-tihuan.html)
+- [原生 IP 是什么？原生 IP 和广播 IP 的区别、怎么检测，用 AI 和流媒体为什么要原生](guides/yuansheng-ip-guangbo-ip.md) · [完整版](https://m.mingfeng-mall.xyz/guide/yuansheng-ip-guangbo-ip.html)
 
 全部指南目录：[guides/](guides/README.md)
 
