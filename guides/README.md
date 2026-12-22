@@ -12,6 +12,15 @@
 | [WebRTC 泄露检测与解决：Chrome、Edge、Firefox 怎么防止真实 IP 暴露](webrtc-xielou-jiance.md) | 开了代理，WebRTC 检测却显示本地真实 IP |
 | [静态住宅 IP 是什么？和动态住宅 IP、代理 IP、机场节点的区别，AI 用户怎么选](jingtai-zhuzhai-ip-ai.md) | 静态住宅 IP、动态住宅 IP、家宽 IP、ISP 代理、机场节点有什么区别 |
 | [家宽机场、纯净 IP 机场、原生 IP 机场是什么？2026 年 AI 用户选购清单](jiakuan-jichang-chunjing-ip.md) | 家宽机场、纯净 IP 机场、原生 IP 机场、GPT 机场分别指什么 |
+| [Codex 下载安装与使用教程：官网入口、CLI / 桌面 App / VS Code 插件，国内网络怎么设置](codex-xiazai-anzhuang-jiaocheng.md) | OpenAI Codex 官网在哪、怎么下载安装 |
+| [Gemini 官网入口在哪？网页版、手机 App 下载、AI Studio 区别，国内怎么访问](gemini-guanwang-rukou-xiazai.md) | Gemini 官网是 gemini.google.com 吗 |
+| [Gemini CLI 安装教程：npm 一行命令安装、Google 账号登录、API Key 配置与国内代理设置](gemini-cli-anzhuang-jiaocheng.md) | Gemini CLI 怎么安装和登录 |
+| [Claude 官网入口在哪？克劳德 AI 网页版、桌面端、手机 App 和 Claude Code 怎么选](claude-guanwang-rukou.md) | Claude（克劳德 AI）官网是 claude.ai 吗 |
+| [Claude 账号被封、提示「Your account is on hold」怎么办？提示含义、申诉步骤与防封清单](claude-zhanghao-on-hold-shensu.md) | Claude 提示 Your access to Claude is on hold、Your account is on hold and can't use Claude Code、账号被停用时分别是什么意思 |
+| [ChatGPT 官网入口在哪？chatgpt.com 网页版、电脑客户端、手机 App 下载与镜像站分辨](chatgpt-guanwang-rukou.md) | ChatGPT 官网是 chatgpt.com 还是 chat.openai.com |
+| [2027 年稳定机场推荐：什么样的机场才算稳定？6 个硬指标与一周实测方法](wending-jichang-tuijian-2027.md) | 2027 年梯子 / 机场推荐怎么选才稳定 |
+| [Clash for Windows 停更了还能用吗？替代客户端推荐与订阅迁移教程（Clash Verge Rev / FlClash / v2rayN）](clash-for-windows-tingeng-tihuan.md) | Clash for Windows（CFW）已停止更新，还能继续用吗 |
+| [原生 IP 是什么？原生 IP 和广播 IP 的区别、怎么检测，用 AI 和流媒体为什么要原生](yuansheng-ip-guangbo-ip.md) | 原生 IP 和广播 IP 有什么区别 |
 
 更多指南：https://m.mingfeng-mall.xyz/guide/
 
