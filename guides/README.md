@@ -21,6 +21,7 @@
 | [2027 年稳定机场推荐：什么样的机场才算稳定？6 个硬指标与一周实测方法](wending-jichang-tuijian-2027.md) | 2027 年梯子 / 机场推荐怎么选才稳定 |
 | [Clash for Windows 停更了还能用吗？替代客户端推荐与订阅迁移教程（Clash Verge Rev / FlClash / v2rayN）](clash-for-windows-tingeng-tihuan.md) | Clash for Windows（CFW）已停止更新，还能继续用吗 |
 | [原生 IP 是什么？原生 IP 和广播 IP 的区别、怎么检测，用 AI 和流媒体为什么要原生](yuansheng-ip-guangbo-ip.md) | 原生 IP 和广播 IP 有什么区别 |
+| [AI 中转站 vs 原生 IP 直连：Claude Code、Codex 该用哪个？优缺点、费用和选择方法](ai-zhongzhuanzhan-vs-yuansheng-ip.md) | Claude Code、Codex 用 API 中转站还是自己的官方账号加原生 IP 直连 |
 
 更多指南：https://m.mingfeng-mall.xyz/guide/
 
