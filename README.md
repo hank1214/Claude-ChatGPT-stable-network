@@ -16,6 +16,7 @@
 - [五、Clash / mihomo：给 AI 单独分流（可直接抄）](#五clash--mihomo给-ai-单独分流可直接抄)
 - [六、住宅 IP 和机房 IP 对比](#六住宅-ip-和机房-ip-对比)
 - [七、常见问题](#七常见问题)
+- [专题指南（精简版）](#专题指南精简版)
 - [八、云起机场：免费试用 + 1 天体验卡](#八云起机场免费试用--1-天体验卡)
 - [推广合作 / AFF](#推广合作--aff)
 
@@ -141,6 +142,19 @@ rules:
 
 **Q：要不要开「自动选择」？**
 日常可以开；AI 分组不要开，手动固定一个节点。
+
+## 专题指南（精简版）
+
+- [IP 纯净度怎么检测？ippure、ping0 结果逐项看懂，AI 用户该看哪几项](guides/ip-chunjingdu-jiance.md) · [完整版](https://m.mingfeng-mall.xyz/guide/ip-chunjingdu-jiance.html)
+- [谷歌账号地区怎么查、怎么改？Gemini 提示不支持所在地区的处理方法](guides/guge-zhanghao-gai-diqu.md) · [完整版](https://m.mingfeng-mall.xyz/guide/guge-zhanghao-gai-diqu.html)
+- [ChatGPT、Codex 会封号吗？封号常见原因、申诉邮件怎么写与日常预防](guides/chatgpt-codex-fenghao-shensu.md) · [完整版](https://m.mingfeng-mall.xyz/guide/chatgpt-codex-fenghao-shensu.html)
+- [Claude Code 安装教程：Windows、macOS、Linux 一行命令安装与国内网络超时处理](guides/claude-code-anzhuang-jiaocheng.md) · [完整版](https://m.mingfeng-mall.xyz/guide/claude-code-anzhuang-jiaocheng.html)
+- [Google Antigravity 国内怎么用？代理设置、登录卡住与「不支持所在地区」的处理](guides/antigravity-guonei-daili.md) · [完整版](https://m.mingfeng-mall.xyz/guide/antigravity-guonei-daili.html)
+- [WebRTC 泄露检测与解决：Chrome、Edge、Firefox 怎么防止真实 IP 暴露](guides/webrtc-xielou-jiance.md) · [完整版](https://m.mingfeng-mall.xyz/guide/webrtc-xielou-jiance.html)
+- [静态住宅 IP 是什么？和动态住宅 IP、代理 IP、机场节点的区别，AI 用户怎么选](guides/jingtai-zhuzhai-ip-ai.md) · [完整版](https://m.mingfeng-mall.xyz/guide/jingtai-zhuzhai-ip-ai.html)
+- [家宽机场、纯净 IP 机场、原生 IP 机场是什么？2026 年 AI 用户选购清单](guides/jiakuan-jichang-chunjing-ip.md) · [完整版](https://m.mingfeng-mall.xyz/guide/jiakuan-jichang-chunjing-ip.html)
+
+全部指南目录：[guides/](guides/README.md)
 
 ## 八、云起机场：免费试用 + 1 天体验卡
 
