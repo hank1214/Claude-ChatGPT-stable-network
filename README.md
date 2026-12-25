@@ -1,11 +1,13 @@
 # Claude / ChatGPT 稳定使用的网络环境指南
 
 > 住宅 IP 和机房 IP 有什么区别、为什么会被风控、怎么自查 IPv6 / DNS / WebRTC 泄露、Clash 怎么给 AI 单独分流。
-> 适合在用 Claude、ChatGPT、Gemini 等 AI 服务，经常遇到验证、限制、封号的朋友。最后更新：2026-12-21。
+> 适合在用 Claude、ChatGPT、Gemini 等 AI 服务，经常遇到验证、限制、封号的朋友。最后更新：2026-12-25。
 
 **关键词**：机场推荐 · 科学上网 · Claude 封号 · ChatGPT 风控 · 住宅 IP · 原生 IP · Clash 分流 · mihomo · 小火箭
 
 > 先说明：账号被限制的原因很多，包括付款方式、使用地区、使用行为等，网络环境只是其中一项。本文讲的是把网络这一项做到不出问题，**不能保证账号一定不被封**。**Claude 账号需自备，限 Anthropic 支持的国家/地区使用**；ChatGPT、Gemini 同样请以官方支持地区和服务条款为准。
+
+> 💡 想先试住宅 IP 对 AI 有没有帮助：云起机场有 [**1 天体验卡**](https://m.mingfeng-mall.xyz/?utm_source=gh_daypass_ai#plans)，台湾住宅 AI 线路 ¥10 / 10GB，普通直连 ¥5 / 20GB，24 小时，不自动续费。（广告，本仓库由云起机场运营方维护，详见[第八节](#八云起机场免费试用--1-天体验卡)）
 
 ## 目录
 
@@ -192,6 +194,8 @@ rules:
 | AI 组合包（直连＋AI 住宅） | 直连 200GB＋AI 住宅 200GB | 新客首购 ¥106 | ¥975 | AI 重度用户，日常流量走直连 |
 
 Claude 账号需自备，限 Anthropic 支持的国家/地区使用。
+
+👉 **[直接买 1 天体验卡](https://m.mingfeng-mall.xyz/?utm_source=gh_daypass_ai#plans)**
 
 👉 **入口（发布页，自动选可用地址）：https://go.yqlink.top:8443/go/**
 
