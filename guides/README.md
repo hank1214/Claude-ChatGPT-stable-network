@@ -22,6 +22,8 @@
 | [Clash for Windows 停更了还能用吗？替代客户端推荐与订阅迁移教程（Clash Verge Rev / FlClash / v2rayN）](clash-for-windows-tingeng-tihuan.md) | Clash for Windows（CFW）已停止更新，还能继续用吗 |
 | [原生 IP 是什么？原生 IP 和广播 IP 的区别、怎么检测，用 AI 和流媒体为什么要原生](yuansheng-ip-guangbo-ip.md) | 原生 IP 和广播 IP 有什么区别 |
 | [AI 中转站 vs 原生 IP 直连：Claude Code、Codex 该用哪个？优缺点、费用和选择方法](ai-zhongzhuanzhan-vs-yuansheng-ip.md) | Claude Code、Codex 用 API 中转站还是自己的官方账号加原生 IP 直连 |
+| [OpenAI API 报错「unsupported_country_region_territory」是什么意思？403 原因与排查（2027 最新）](openai-api-unsupported-country.md) | 调用 OpenAI API 返回 403「Country, region, or territory not supported」、错误码 unsupported_country_region_territory |
+| [Gemini API 报错「User location is not supported for the API use」是什么意思？原因与排查（2027 最新）](gemini-api-user-location-not-supported.md) | 调用 Gemini API、Gemini CLI 或 AI Studio 时提示 User location is not supported for the API use（400 FAILED_PRECONDITION） |
 
 更多指南：https://m.mingfeng-mall.xyz/guide/
 
