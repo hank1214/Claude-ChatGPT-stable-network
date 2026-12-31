@@ -2,7 +2,7 @@
 
 > Google Antigravity（反重力）在国内打开后登录卡住、Agent 一直转圈、提示账号不符合条件或所在地区不可用？讲清 Antigravity 的网络请求有哪些、为什么推荐 TUN 模式、代理设置方法、谷歌账号地区检查与排查顺序。
 >
-> 这是精简版。**完整图文版（含常见问题与更多步骤）：[Google Antigravity 国内怎么用？代理设置、登录卡住与「不支持所在地区」的处理](https://m.mingfeng-mall.xyz/guide/antigravity-guonei-daili.html)**
+> 这是精简版。**完整图文版（含常见问题与更多步骤）：[Google Antigravity 国内怎么用？代理设置、登录卡住与「不支持所在地区」的处理](https://go.tinyfernpot.garden/guide/antigravity-guonei-daili.html)**
 
 Antigravity 的网络请求分四类：界面 / 扩展、浏览器登录、**后台 Agent 模型请求**、Agent 执行的命令。只要一类没走代理，就会「界面能开、Agent 不动」。
 
@@ -38,6 +38,6 @@ Clash Verge Rev 打开「虚拟网卡模式」（Windows 先装服务模式）�
 
 Claude 账号需自备，限 Anthropic 支持的国家/地区使用。
 
-👉 入口（发布页）：https://go.yqlink.top:8443/go/ · 完整版文章：https://m.mingfeng-mall.xyz/guide/antigravity-guonei-daili.html
+👉 入口（发布页）：https://go.yqlink.top:8443/go/ · 完整版文章：https://go.tinyfernpot.garden/guide/antigravity-guonei-daili.html
 
 [← 返回指南目录](README.md) · [返回仓库首页](../README.md)
