@@ -2,7 +2,7 @@
 
 > OpenAI Codex 官网在哪、怎么下载安装？讲清 Codex CLI、桌面 App、IDE 插件和云端 Codex 的区别，npm / Homebrew 安装命令，ChatGPT 账号登录，以及国内使用时代理、TUN 和常见报错的处理。
 >
-> 这是精简版。**完整图文版（含常见问题与更多步骤）：[Codex 下载安装与使用教程：官网入口、CLI / 桌面 App / VS Code 插件，国内网络怎么设置](https://m.mingfeng-mall.xyz/guide/codex-xiazai-anzhuang-jiaocheng.html)**
+> 这是精简版。**完整图文版（含常见问题与更多步骤）：[Codex 下载安装与使用教程：官网入口、CLI / 桌面 App / VS Code 插件，国内网络怎么设置](https://go.tinyfernpot.garden/guide/codex-xiazai-anzhuang-jiaocheng.html)**
 
 Codex 有四种形态：**CLI、桌面 App、IDE 插件、云端 Codex（chatgpt.com/codex）**。开发者首选 CLI。
 
@@ -42,6 +42,6 @@ Codex 有四种形态：**CLI、桌面 App、IDE 插件、云端 Codex（chatgpt
 
 Claude 账号需自备，限 Anthropic 支持的国家/地区使用。
 
-👉 入口（发布页）：https://go.yqlink.top:8443/go/ · 完整版文章：https://m.mingfeng-mall.xyz/guide/codex-xiazai-anzhuang-jiaocheng.html
+👉 入口（发布页）：https://go.yqlink.top:8443/go/ · 完整版文章：https://go.tinyfernpot.garden/guide/codex-xiazai-anzhuang-jiaocheng.html
 
 [← 返回指南目录](README.md) · [返回仓库首页](../README.md)
