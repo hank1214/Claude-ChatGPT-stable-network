@@ -2,7 +2,7 @@
 
 > Claude（克劳德 AI）官网是 claude.ai 吗？讲清 Claude 网页版、Windows / Mac 桌面端、手机 App、Claude Code 和 API 控制台的官方入口，支持地区、注册需要什么，以及怎么避开镜像站和共享账号。
 >
-> 这是精简版。**完整图文版（含常见问题与更多步骤）：[Claude 官网入口在哪？克劳德 AI 网页版、桌面端、手机 App 和 Claude Code 怎么选](https://m.mingfeng-mall.xyz/guide/claude-guanwang-rukou.html)**
+> 这是精简版。**完整图文版（含常见问题与更多步骤）：[Claude 官网入口在哪？克劳德 AI 网页版、桌面端、手机 App 和 Claude Code 怎么选](https://go.tinyfernpot.garden/guide/claude-guanwang-rukou.html)**
 
 ## 官方入口
 
@@ -40,6 +40,6 @@
 
 Claude 账号需自备，限 Anthropic 支持的国家/地区使用。
 
-👉 入口（发布页）：https://go.yqlink.top:8443/go/ · 完整版文章：https://m.mingfeng-mall.xyz/guide/claude-guanwang-rukou.html
+👉 入口（发布页）：https://go.yqlink.top:8443/go/ · 完整版文章：https://go.tinyfernpot.garden/guide/claude-guanwang-rukou.html
 
 [← 返回指南目录](README.md) · [返回仓库首页](../README.md)
