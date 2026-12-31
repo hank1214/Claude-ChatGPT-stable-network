@@ -7,7 +7,7 @@
 
 > 先说明：账号被限制的原因很多，包括付款方式、使用地区、使用行为等，网络环境只是其中一项。本文讲的是把网络这一项做到不出问题，**不能保证账号一定不被封**。**Claude 账号需自备，限 Anthropic 支持的国家/地区使用**；ChatGPT、Gemini 同样请以官方支持地区和服务条款为准。
 
-> 💡 想先试住宅 IP 对 AI 有没有帮助：云起机场有 [**1 天体验卡**](https://m.mingfeng-mall.xyz/?utm_source=gh_daypass_ai#plans)，台湾住宅 AI 线路 ¥10 / 10GB，新加坡直连 ¥5 / 20GB，不限速，24 小时，不自动续费。（广告，本仓库由云起机场运营方维护，详见[第八节](#八云起机场免费试用--1-天体验卡)）
+> 💡 想先试住宅 IP 对 AI 有没有帮助：云起机场有 [**1 天体验卡**](https://go.tinyfernpot.garden/?utm_source=gh_daypass_ai#plans)，台湾住宅 AI 线路 ¥10 / 10GB，新加坡直连 ¥5 / 20GB，不限速，24 小时，不自动续费。（广告，本仓库由云起机场运营方维护，详见[第八节](#八云起机场免费试用--1-天体验卡)）
 
 ## 目录
 
@@ -147,23 +147,23 @@ rules:
 
 ## 专题指南（精简版）
 
-- [IP 纯净度怎么检测？ippure、ping0 结果逐项看懂，AI 用户该看哪几项](guides/ip-chunjingdu-jiance.md) · [完整版](https://m.mingfeng-mall.xyz/guide/ip-chunjingdu-jiance.html)
-- [谷歌账号地区怎么查、怎么改？Gemini 提示不支持所在地区的处理方法](guides/guge-zhanghao-gai-diqu.md) · [完整版](https://m.mingfeng-mall.xyz/guide/guge-zhanghao-gai-diqu.html)
-- [ChatGPT、Codex 会封号吗？封号常见原因、申诉邮件怎么写与日常预防](guides/chatgpt-codex-fenghao-shensu.md) · [完整版](https://m.mingfeng-mall.xyz/guide/chatgpt-codex-fenghao-shensu.html)
-- [Claude Code 安装教程：Windows、macOS、Linux 一行命令安装与国内网络超时处理](guides/claude-code-anzhuang-jiaocheng.md) · [完整版](https://m.mingfeng-mall.xyz/guide/claude-code-anzhuang-jiaocheng.html)
-- [Google Antigravity 国内怎么用？代理设置、登录卡住与「不支持所在地区」的处理](guides/antigravity-guonei-daili.md) · [完整版](https://m.mingfeng-mall.xyz/guide/antigravity-guonei-daili.html)
-- [WebRTC 泄露检测与解决：Chrome、Edge、Firefox 怎么防止真实 IP 暴露](guides/webrtc-xielou-jiance.md) · [完整版](https://m.mingfeng-mall.xyz/guide/webrtc-xielou-jiance.html)
-- [静态住宅 IP 是什么？和动态住宅 IP、代理 IP、机场节点的区别，AI 用户怎么选](guides/jingtai-zhuzhai-ip-ai.md) · [完整版](https://m.mingfeng-mall.xyz/guide/jingtai-zhuzhai-ip-ai.html)
-- [家宽机场、纯净 IP 机场、原生 IP 机场是什么？2026 年 AI 用户选购清单](guides/jiakuan-jichang-chunjing-ip.md) · [完整版](https://m.mingfeng-mall.xyz/guide/jiakuan-jichang-chunjing-ip.html)
-- [Codex 下载安装与使用教程：官网入口、CLI / 桌面 App / VS Code 插件，国内网络怎么设置](guides/codex-xiazai-anzhuang-jiaocheng.md) · [完整版](https://m.mingfeng-mall.xyz/guide/codex-xiazai-anzhuang-jiaocheng.html)
-- [Gemini 官网入口在哪？网页版、手机 App 下载、AI Studio 区别，国内怎么访问](guides/gemini-guanwang-rukou-xiazai.md) · [完整版](https://m.mingfeng-mall.xyz/guide/gemini-guanwang-rukou-xiazai.html)
-- [Gemini CLI 安装教程：npm 一行命令安装、Google 账号登录、API Key 配置与国内代理设置](guides/gemini-cli-anzhuang-jiaocheng.md) · [完整版](https://m.mingfeng-mall.xyz/guide/gemini-cli-anzhuang-jiaocheng.html)
-- [Claude 官网入口在哪？克劳德 AI 网页版、桌面端、手机 App 和 Claude Code 怎么选](guides/claude-guanwang-rukou.md) · [完整版](https://m.mingfeng-mall.xyz/guide/claude-guanwang-rukou.html)
-- [Claude 账号被封、提示「Your account is on hold」怎么办？提示含义、申诉步骤与防封清单](guides/claude-zhanghao-on-hold-shensu.md) · [完整版](https://m.mingfeng-mall.xyz/guide/claude-zhanghao-on-hold-shensu.html)
-- [ChatGPT 官网入口在哪？chatgpt.com 网页版、电脑客户端、手机 App 下载与镜像站分辨](guides/chatgpt-guanwang-rukou.md) · [完整版](https://m.mingfeng-mall.xyz/guide/chatgpt-guanwang-rukou.html)
-- [2027 年稳定机场推荐：什么样的机场才算稳定？6 个硬指标与一周实测方法](guides/wending-jichang-tuijian-2027.md) · [完整版](https://m.mingfeng-mall.xyz/guide/wending-jichang-tuijian-2027.html)
-- [Clash for Windows 停更了还能用吗？替代客户端推荐与订阅迁移教程（Clash Verge Rev / FlClash / v2rayN）](guides/clash-for-windows-tingeng-tihuan.md) · [完整版](https://m.mingfeng-mall.xyz/guide/clash-for-windows-tingeng-tihuan.html)
-- [原生 IP 是什么？原生 IP 和广播 IP 的区别、怎么检测，用 AI 和流媒体为什么要原生](guides/yuansheng-ip-guangbo-ip.md) · [完整版](https://m.mingfeng-mall.xyz/guide/yuansheng-ip-guangbo-ip.html)
+- [IP 纯净度怎么检测？ippure、ping0 结果逐项看懂，AI 用户该看哪几项](guides/ip-chunjingdu-jiance.md) · [完整版](https://go.tinyfernpot.garden/guide/ip-chunjingdu-jiance.html)
+- [谷歌账号地区怎么查、怎么改？Gemini 提示不支持所在地区的处理方法](guides/guge-zhanghao-gai-diqu.md) · [完整版](https://go.tinyfernpot.garden/guide/guge-zhanghao-gai-diqu.html)
+- [ChatGPT、Codex 会封号吗？封号常见原因、申诉邮件怎么写与日常预防](guides/chatgpt-codex-fenghao-shensu.md) · [完整版](https://go.tinyfernpot.garden/guide/chatgpt-codex-fenghao-shensu.html)
+- [Claude Code 安装教程：Windows、macOS、Linux 一行命令安装与国内网络超时处理](guides/claude-code-anzhuang-jiaocheng.md) · [完整版](https://go.tinyfernpot.garden/guide/claude-code-anzhuang-jiaocheng.html)
+- [Google Antigravity 国内怎么用？代理设置、登录卡住与「不支持所在地区」的处理](guides/antigravity-guonei-daili.md) · [完整版](https://go.tinyfernpot.garden/guide/antigravity-guonei-daili.html)
+- [WebRTC 泄露检测与解决：Chrome、Edge、Firefox 怎么防止真实 IP 暴露](guides/webrtc-xielou-jiance.md) · [完整版](https://go.tinyfernpot.garden/guide/webrtc-xielou-jiance.html)
+- [静态住宅 IP 是什么？和动态住宅 IP、代理 IP、机场节点的区别，AI 用户怎么选](guides/jingtai-zhuzhai-ip-ai.md) · [完整版](https://go.tinyfernpot.garden/guide/jingtai-zhuzhai-ip-ai.html)
+- [家宽机场、纯净 IP 机场、原生 IP 机场是什么？2026 年 AI 用户选购清单](guides/jiakuan-jichang-chunjing-ip.md) · [完整版](https://go.tinyfernpot.garden/guide/jiakuan-jichang-chunjing-ip.html)
+- [Codex 下载安装与使用教程：官网入口、CLI / 桌面 App / VS Code 插件，国内网络怎么设置](guides/codex-xiazai-anzhuang-jiaocheng.md) · [完整版](https://go.tinyfernpot.garden/guide/codex-xiazai-anzhuang-jiaocheng.html)
+- [Gemini 官网入口在哪？网页版、手机 App 下载、AI Studio 区别，国内怎么访问](guides/gemini-guanwang-rukou-xiazai.md) · [完整版](https://go.tinyfernpot.garden/guide/gemini-guanwang-rukou-xiazai.html)
+- [Gemini CLI 安装教程：npm 一行命令安装、Google 账号登录、API Key 配置与国内代理设置](guides/gemini-cli-anzhuang-jiaocheng.md) · [完整版](https://go.tinyfernpot.garden/guide/gemini-cli-anzhuang-jiaocheng.html)
+- [Claude 官网入口在哪？克劳德 AI 网页版、桌面端、手机 App 和 Claude Code 怎么选](guides/claude-guanwang-rukou.md) · [完整版](https://go.tinyfernpot.garden/guide/claude-guanwang-rukou.html)
+- [Claude 账号被封、提示「Your account is on hold」怎么办？提示含义、申诉步骤与防封清单](guides/claude-zhanghao-on-hold-shensu.md) · [完整版](https://go.tinyfernpot.garden/guide/claude-zhanghao-on-hold-shensu.html)
+- [ChatGPT 官网入口在哪？chatgpt.com 网页版、电脑客户端、手机 App 下载与镜像站分辨](guides/chatgpt-guanwang-rukou.md) · [完整版](https://go.tinyfernpot.garden/guide/chatgpt-guanwang-rukou.html)
+- [2027 年稳定机场推荐：什么样的机场才算稳定？6 个硬指标与一周实测方法](guides/wending-jichang-tuijian-2027.md) · [完整版](https://go.tinyfernpot.garden/guide/wending-jichang-tuijian-2027.html)
+- [Clash for Windows 停更了还能用吗？替代客户端推荐与订阅迁移教程（Clash Verge Rev / FlClash / v2rayN）](guides/clash-for-windows-tingeng-tihuan.md) · [完整版](https://go.tinyfernpot.garden/guide/clash-for-windows-tingeng-tihuan.html)
+- [原生 IP 是什么？原生 IP 和广播 IP 的区别、怎么检测，用 AI 和流媒体为什么要原生](guides/yuansheng-ip-guangbo-ip.md) · [完整版](https://go.tinyfernpot.garden/guide/yuansheng-ip-guangbo-ip.html)
 
 全部指南目录：[guides/](guides/README.md)
 
@@ -195,7 +195,7 @@ rules:
 
 Claude 账号需自备，限 Anthropic 支持的国家/地区使用。
 
-👉 **[直接买 1 天体验卡](https://m.mingfeng-mall.xyz/?utm_source=gh_daypass_ai#plans)**
+👉 **[直接买 1 天体验卡](https://go.tinyfernpot.garden/?utm_source=gh_daypass_ai#plans)**
 
 👉 **入口（发布页，自动选可用地址）：https://go.yqlink.top:8443/go/**
 
