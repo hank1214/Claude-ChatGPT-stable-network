@@ -2,7 +2,7 @@
 
 > 开了代理，WebRTC 检测却显示本地真实 IP？讲清 WebRTC 泄露是什么、用 browserleaks / ipleak 怎么检测、结果怎么看，以及 Chrome、Edge、Firefox、手机端的具体解决方法和 TUN 模式的作用。
 >
-> 这是精简版。**完整图文版（含常见问题与更多步骤）：[WebRTC 泄露检测与解决：Chrome、Edge、Firefox 怎么防止真实 IP 暴露](https://m.mingfeng-mall.xyz/guide/webrtc-xielou-jiance.html)**
+> 这是精简版。**完整图文版（含常见问题与更多步骤）：[WebRTC 泄露检测与解决：Chrome、Edge、Firefox 怎么防止真实 IP 暴露](https://go.tinyfernpot.garden/guide/webrtc-xielou-jiance.html)**
 
 WebRTC 用 UDP 向 STUN 服务器探测地址。**系统代理不接管 UDP**，所以网站可能通过 WebRTC 读到你的真实公网 IP。
 
@@ -36,6 +36,6 @@ WebRTC 用 UDP 向 STUN 服务器探测地址。**系统代理不接管 UDP**，
 
 Claude 账号需自备，限 Anthropic 支持的国家/地区使用。
 
-👉 入口（发布页）：https://go.yqlink.top:8443/go/ · 完整版文章：https://m.mingfeng-mall.xyz/guide/webrtc-xielou-jiance.html
+👉 入口（发布页）：https://go.yqlink.top:8443/go/ · 完整版文章：https://go.tinyfernpot.garden/guide/webrtc-xielou-jiance.html
 
 [← 返回指南目录](README.md) · [返回仓库首页](../README.md)
