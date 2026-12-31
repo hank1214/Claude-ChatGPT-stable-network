@@ -2,7 +2,7 @@
 
 > 家宽机场、纯净 IP 机场、原生 IP 机场、GPT 机场分别指什么？讲清这些宣传词背后的真实区别、常见的夸大宣传、试用期该怎么测，以及用 ChatGPT、Claude、Gemini 的 AI 用户怎么按预算选机场。
 >
-> 这是精简版。**完整图文版（含常见问题与更多步骤）：[家宽机场、纯净 IP 机场、原生 IP 机场是什么？2026 年 AI 用户选购清单](https://m.mingfeng-mall.xyz/guide/jiakuan-jichang-chunjing-ip.html)**
+> 这是精简版。**完整图文版（含常见问题与更多步骤）：[家宽机场、纯净 IP 机场、原生 IP 机场是什么？2026 年 AI 用户选购清单](https://go.tinyfernpot.garden/guide/jiakuan-jichang-chunjing-ip.html)**
 
 机场宣传词没有统一标准。对 AI 用户，只看三个可验证的事实：**IP 类型是不是住宅、出口是不是固定、地区是不是受支持**。
 
@@ -39,6 +39,6 @@
 
 Claude 账号需自备，限 Anthropic 支持的国家/地区使用。
 
-👉 入口（发布页）：https://go.yqlink.top:8443/go/ · 完整版文章：https://m.mingfeng-mall.xyz/guide/jiakuan-jichang-chunjing-ip.html
+👉 入口（发布页）：https://go.yqlink.top:8443/go/ · 完整版文章：https://go.tinyfernpot.garden/guide/jiakuan-jichang-chunjing-ip.html
 
 [← 返回指南目录](README.md) · [返回仓库首页](../README.md)
