@@ -2,7 +2,7 @@
 
 > Claude Code、Codex 用 API 中转站还是自己的官方账号加原生 IP 直连？对比两种方式的原理、费用、稳定性、隐私和封号风险，讲清各自适合谁、怎么配置、怎么避坑，以及两者混用的方法。
 >
-> 这是精简版。**完整图文版（含常见问题与更多步骤）：[AI 中转站 vs 原生 IP 直连：Claude Code、Codex 该用哪个？优缺点、费用和选择方法](https://m.mingfeng-mall.xyz/guide/ai-zhongzhuanzhan-vs-yuansheng-ip.html)**
+> 这是精简版。**完整图文版（含常见问题与更多步骤）：[AI 中转站 vs 原生 IP 直连：Claude Code、Codex 该用哪个？优缺点、费用和选择方法](https://go.tinyfernpot.garden/guide/ai-zhongzhuanzhan-vs-yuansheng-ip.html)**
 
 **中转站** = 换一个卖家：改 Base URL、填中转 Key，不需要官方账号。**原生 IP 直连** = 换一条路：用自己的官方账号，走固定、干净的原生住宅 IP。
 
@@ -31,6 +31,6 @@
 
 Claude 账号需自备，限 Anthropic 支持的国家/地区使用。
 
-👉 入口（发布页）：https://go.yqlink.top:8443/go/ · 完整版文章：https://m.mingfeng-mall.xyz/guide/ai-zhongzhuanzhan-vs-yuansheng-ip.html
+👉 入口（发布页）：https://go.yqlink.top:8443/go/ · 完整版文章：https://go.tinyfernpot.garden/guide/ai-zhongzhuanzhan-vs-yuansheng-ip.html
 
 [← 返回指南目录](README.md) · [返回仓库首页](../README.md)
