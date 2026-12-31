@@ -2,7 +2,7 @@
 
 > ChatGPT 官网是 chatgpt.com 还是 chat.openai.com？列出 ChatGPT 网页版、Windows / Mac 客户端、安卓 / iPhone App、Codex 和 API 平台的官方入口，国内访问条件、常见打不开原因，以及怎么分辨镜像站和山寨 App。
 >
-> 这是精简版。**完整图文版（含常见问题与更多步骤）：[ChatGPT 官网入口在哪？chatgpt.com 网页版、电脑客户端、手机 App 下载与镜像站分辨](https://m.mingfeng-mall.xyz/guide/chatgpt-guanwang-rukou.html)**
+> 这是精简版。**完整图文版（含常见问题与更多步骤）：[ChatGPT 官网入口在哪？chatgpt.com 网页版、电脑客户端、手机 App 下载与镜像站分辨](https://go.tinyfernpot.garden/guide/chatgpt-guanwang-rukou.html)**
 
 ## 官方入口
 
@@ -37,6 +37,6 @@ OpenAI 不向**中国大陆、香港**提供服务，需要台湾、日本、新
 
 Claude 账号需自备，限 Anthropic 支持的国家/地区使用。
 
-👉 入口（发布页）：https://go.yqlink.top:8443/go/ · 完整版文章：https://m.mingfeng-mall.xyz/guide/chatgpt-guanwang-rukou.html
+👉 入口（发布页）：https://go.yqlink.top:8443/go/ · 完整版文章：https://go.tinyfernpot.garden/guide/chatgpt-guanwang-rukou.html
 
 [← 返回指南目录](README.md) · [返回仓库首页](../README.md)
