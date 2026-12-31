@@ -2,7 +2,7 @@
 
 > 原生 IP 和广播 IP 有什么区别？讲清 IP 注册地、ASN、BGP 广播的原理，ping0、ipinfo、IP2Location 怎么看出一个 IP 是不是原生，原生 IP 与住宅 IP 的关系，以及用 ChatGPT、Claude、Netflix 时为什么要选原生 IP。
 >
-> 这是精简版。**完整图文版（含常见问题与更多步骤）：[原生 IP 是什么？原生 IP 和广播 IP 的区别、怎么检测，用 AI 和流媒体为什么要原生](https://m.mingfeng-mall.xyz/guide/yuansheng-ip-guangbo-ip.html)**
+> 这是精简版。**完整图文版（含常见问题与更多步骤）：[原生 IP 是什么？原生 IP 和广播 IP 的区别、怎么检测，用 AI 和流媒体为什么要原生](https://go.tinyfernpot.garden/guide/yuansheng-ip-guangbo-ip.html)**
 
 **原生 IP**：登记国家 = 实际使用国家。**广播 IP**：登记在 A 国，通过 BGP 广播到 B 国使用。
 
@@ -36,6 +36,6 @@
 
 Claude 账号需自备，限 Anthropic 支持的国家/地区使用。
 
-👉 入口（发布页）：https://go.yqlink.top:8443/go/ · 完整版文章：https://m.mingfeng-mall.xyz/guide/yuansheng-ip-guangbo-ip.html
+👉 入口（发布页）：https://go.yqlink.top:8443/go/ · 完整版文章：https://go.tinyfernpot.garden/guide/yuansheng-ip-guangbo-ip.html
 
 [← 返回指南目录](README.md) · [返回仓库首页](../README.md)
