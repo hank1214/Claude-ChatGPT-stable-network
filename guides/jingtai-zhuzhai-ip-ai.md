@@ -2,7 +2,7 @@
 
 > 静态住宅 IP、动态住宅 IP、家宽 IP、ISP 代理、机场节点有什么区别？讲清各自的原理、优缺点和价格为什么差这么多，以及用 ChatGPT、Claude、Gemini 等 AI 服务时该选哪种、购买前怎么验证。
 >
-> 这是精简版。**完整图文版（含常见问题与更多步骤）：[静态住宅 IP 是什么？和动态住宅 IP、代理 IP、机场节点的区别，AI 用户怎么选](https://m.mingfeng-mall.xyz/guide/jingtai-zhuzhai-ip-ai.html)**
+> 这是精简版。**完整图文版（含常见问题与更多步骤）：[静态住宅 IP 是什么？和动态住宅 IP、代理 IP、机场节点的区别，AI 用户怎么选](https://go.tinyfernpot.garden/guide/jingtai-zhuzhai-ip-ai.html)**
 
 | 类型 | IP 固定 | 平台识别 | 适合 |
 |---|---|---|---|
@@ -35,6 +35,6 @@
 
 Claude 账号需自备，限 Anthropic 支持的国家/地区使用。
 
-👉 入口（发布页）：https://go.yqlink.top:8443/go/ · 完整版文章：https://m.mingfeng-mall.xyz/guide/jingtai-zhuzhai-ip-ai.html
+👉 入口（发布页）：https://go.yqlink.top:8443/go/ · 完整版文章：https://go.tinyfernpot.garden/guide/jingtai-zhuzhai-ip-ai.html
 
 [← 返回指南目录](README.md) · [返回仓库首页](../README.md)
