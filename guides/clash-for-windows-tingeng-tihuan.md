@@ -2,7 +2,7 @@
 
 > Clash for Windows（CFW）已停止更新，还能继续用吗？讲清停更带来的协议不支持和安全问题，对比 Clash Verge Rev、FlClash、v2rayN 等替代客户端，并给出从 CFW 迁移订阅、清理系统代理的完整步骤。
 >
-> 这是精简版。**完整图文版（含常见问题与更多步骤）：[Clash for Windows 停更了还能用吗？替代客户端推荐与订阅迁移教程（Clash Verge Rev / FlClash / v2rayN）](https://m.mingfeng-mall.xyz/guide/clash-for-windows-tingeng-tihuan.html)**
+> 这是精简版。**完整图文版（含常见问题与更多步骤）：[Clash for Windows 停更了还能用吗？替代客户端推荐与订阅迁移教程（Clash Verge Rev / FlClash / v2rayN）](https://go.tinyfernpot.garden/guide/clash-for-windows-tingeng-tihuan.html)**
 
 CFW 已停更（作者 2023 年底删库），旧内核**不支持 VLESS Reality、Hysteria2、TUIC、AnyTLS** 等新协议，也没有安全更新。网上的「最新版 / 汉化版」都是第三方重打包。
 
@@ -39,6 +39,6 @@ CFW 已停更（作者 2023 年底删库），旧内核**不支持 VLESS Reality
 
 Claude 账号需自备，限 Anthropic 支持的国家/地区使用。
 
-👉 入口（发布页）：https://go.yqlink.top:8443/go/ · 完整版文章：https://m.mingfeng-mall.xyz/guide/clash-for-windows-tingeng-tihuan.html
+👉 入口（发布页）：https://go.yqlink.top:8443/go/ · 完整版文章：https://go.tinyfernpot.garden/guide/clash-for-windows-tingeng-tihuan.html
 
 [← 返回指南目录](README.md) · [返回仓库首页](../README.md)
