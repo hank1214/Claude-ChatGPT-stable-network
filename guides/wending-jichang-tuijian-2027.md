@@ -2,7 +2,7 @@
 
 > 2027 年梯子 / 机场推荐怎么选才稳定？不列排行榜，讲清稳定机场的 6 个硬指标（入口线路、晚高峰、出口固定、备用入口、售后、跑路风险），附一周实测表格、按用途的选择建议，以及 AI 用户需要额外注意的地方。
 >
-> 这是精简版。**完整图文版（含常见问题与更多步骤）：[2027 年稳定机场推荐：什么样的机场才算稳定？6 个硬指标与一周实测方法](https://m.mingfeng-mall.xyz/guide/wending-jichang-tuijian-2027.html)**
+> 这是精简版。**完整图文版（含常见问题与更多步骤）：[2027 年稳定机场推荐：什么样的机场才算稳定？6 个硬指标与一周实测方法](https://go.tinyfernpot.garden/guide/wending-jichang-tuijian-2027.html)**
 
 不看排行榜，看 **6 个可验证的硬指标**：
 
@@ -39,6 +39,6 @@ ChatGPT、Claude、Gemini 都不支持中国大陆、香港出口；AI 走固定
 
 Claude 账号需自备，限 Anthropic 支持的国家/地区使用。
 
-👉 入口（发布页）：https://go.yqlink.top:8443/go/ · 完整版文章：https://m.mingfeng-mall.xyz/guide/wending-jichang-tuijian-2027.html
+👉 入口（发布页）：https://go.yqlink.top:8443/go/ · 完整版文章：https://go.tinyfernpot.garden/guide/wending-jichang-tuijian-2027.html
 
 [← 返回指南目录](README.md) · [返回仓库首页](../README.md)
