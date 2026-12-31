@@ -2,7 +2,7 @@
 
 > Claude 提示 Your access to Claude is on hold、Your account is on hold and can't use Claude Code、账号被停用时分别是什么意思？讲清 claude.ai/restricted 页面、申诉表单怎么填、多久有结果，以及避免 Claude 封号的网络与使用习惯。
 >
-> 这是精简版。**完整图文版（含常见问题与更多步骤）：[Claude 账号被封、提示「Your account is on hold」怎么办？提示含义、申诉步骤与防封清单](https://m.mingfeng-mall.xyz/guide/claude-zhanghao-on-hold-shensu.html)**
+> 这是精简版。**完整图文版（含常见问题与更多步骤）：[Claude 账号被封、提示「Your account is on hold」怎么办？提示含义、申诉步骤与防封清单](https://go.tinyfernpot.garden/guide/claude-zhanghao-on-hold-shensu.html)**
 
 ## 几种提示
 
@@ -46,6 +46,6 @@
 
 Claude 账号需自备，限 Anthropic 支持的国家/地区使用。
 
-👉 入口（发布页）：https://go.yqlink.top:8443/go/ · 完整版文章：https://m.mingfeng-mall.xyz/guide/claude-zhanghao-on-hold-shensu.html
+👉 入口（发布页）：https://go.yqlink.top:8443/go/ · 完整版文章：https://go.tinyfernpot.garden/guide/claude-zhanghao-on-hold-shensu.html
 
 [← 返回指南目录](README.md) · [返回仓库首页](../README.md)
