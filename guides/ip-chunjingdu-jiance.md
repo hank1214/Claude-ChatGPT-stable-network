@@ -2,7 +2,7 @@
 
 > IP 纯净度检测怎么做、结果怎么看？逐项解释 ippure、ping0 等工具里的纯净度分数、IP 类型、原生 IP / 广播 IP、风控值和共享人数，给出用 ChatGPT、Claude 等 AI 服务前的判断标准与常见误区。
 >
-> 这是精简版。**完整图文版（含常见问题与更多步骤）：[IP 纯净度怎么检测？ippure、ping0 结果逐项看懂，AI 用户该看哪几项](https://m.mingfeng-mall.xyz/guide/ip-chunjingdu-jiance.html)**
+> 这是精简版。**完整图文版（含常见问题与更多步骤）：[IP 纯净度怎么检测？ippure、ping0 结果逐项看懂，AI 用户该看哪几项](https://go.tinyfernpot.garden/guide/ip-chunjingdu-jiance.html)**
 
 IP 纯净度不是官方指标，而是 **IP 类型、是否原生、风险记录、共享程度** 几项的统称。AI 平台的风控也参考类似数据。
 
@@ -42,6 +42,6 @@ IP 纯净度不是官方指标，而是 **IP 类型、是否原生、风险记�
 
 Claude 账号需自备，限 Anthropic 支持的国家/地区使用。
 
-👉 入口（发布页）：https://go.yqlink.top:8443/go/ · 完整版文章：https://m.mingfeng-mall.xyz/guide/ip-chunjingdu-jiance.html
+👉 入口（发布页）：https://go.yqlink.top:8443/go/ · 完整版文章：https://go.tinyfernpot.garden/guide/ip-chunjingdu-jiance.html
 
 [← 返回指南目录](README.md) · [返回仓库首页](../README.md)
