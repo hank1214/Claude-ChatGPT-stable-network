@@ -2,7 +2,7 @@
 
 > Gemini 提示「目前不支持你所在的地区」、Antigravity 或 Gemini Code Assist 提示账号不符合条件？多半是谷歌账号关联地区的问题。教你查看谷歌账号地区、通过 country-association-form 申请修改、改完多久生效，以及网络环境怎么配合。
 >
-> 这是精简版。**完整图文版（含常见问题与更多步骤）：[谷歌账号地区怎么查、怎么改？Gemini 提示不支持所在地区的处理方法](https://m.mingfeng-mall.xyz/guide/guge-zhanghao-gai-diqu.html)**
+> 这是精简版。**完整图文版（含常见问题与更多步骤）：[谷歌账号地区怎么查、怎么改？Gemini 提示不支持所在地区的处理方法](https://go.tinyfernpot.garden/guide/guge-zhanghao-gai-diqu.html)**
 
 Gemini 提示「目前不支持你所在的地区」、换节点也没用，多半是 **谷歌账号关联地区** 的问题：它不会因为换一次节点就改变。
 
@@ -36,6 +36,6 @@ Gemini 提示「目前不支持你所在的地区」、换节点也没用，多�
 
 Claude 账号需自备，限 Anthropic 支持的国家/地区使用。
 
-👉 入口（发布页）：https://go.yqlink.top:8443/go/ · 完整版文章：https://m.mingfeng-mall.xyz/guide/guge-zhanghao-gai-diqu.html
+👉 入口（发布页）：https://go.yqlink.top:8443/go/ · 完整版文章：https://go.tinyfernpot.garden/guide/guge-zhanghao-gai-diqu.html
 
 [← 返回指南目录](README.md) · [返回仓库首页](../README.md)
