@@ -2,7 +2,7 @@
 
 > Gemini 官网是 gemini.google.com 吗？讲清 Gemini 网页版、安卓 / iPhone App、Google AI Studio、Gemini API 各自的入口和用途，国内访问需要满足的条件，以及「Gemini 在你所在地区不可用」等提示怎么处理。
 >
-> 这是精简版。**完整图文版（含常见问题与更多步骤）：[Gemini 官网入口在哪？网页版、手机 App 下载、AI Studio 区别，国内怎么访问](https://m.mingfeng-mall.xyz/guide/gemini-guanwang-rukou-xiazai.html)**
+> 这是精简版。**完整图文版（含常见问题与更多步骤）：[Gemini 官网入口在哪？网页版、手机 App 下载、AI Studio 区别，国内怎么访问](https://go.tinyfernpot.garden/guide/gemini-guanwang-rukou-xiazai.html)**
 
 ## 官方入口
 
@@ -38,6 +38,6 @@
 
 Claude 账号需自备，限 Anthropic 支持的国家/地区使用。
 
-👉 入口（发布页）：https://go.yqlink.top:8443/go/ · 完整版文章：https://m.mingfeng-mall.xyz/guide/gemini-guanwang-rukou-xiazai.html
+👉 入口（发布页）：https://go.yqlink.top:8443/go/ · 完整版文章：https://go.tinyfernpot.garden/guide/gemini-guanwang-rukou-xiazai.html
 
 [← 返回指南目录](README.md) · [返回仓库首页](../README.md)
