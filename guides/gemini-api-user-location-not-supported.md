@@ -2,7 +2,7 @@
 
 > 调用 Gemini API、Gemini CLI 或 AI Studio 时提示 User location is not supported for the API use（400 FAILED_PRECONDITION）？讲清报错含义、Google 官方可用地区名单、Colab 按实例所在地判断的特殊情况，以及和免费层资格、计费报错的区别与排查步骤。
 >
-> 这是精简版。**完整图文版（含常见问题与更多步骤）：[Gemini API 报错「User location is not supported for the API use」是什么意思？原因与排查（2027 最新）](https://m.mingfeng-mall.xyz/guide/gemini-api-user-location-not-supported.html)**
+> 这是精简版。**完整图文版（含常见问题与更多步骤）：[Gemini API 报错「User location is not supported for the API use」是什么意思？原因与排查（2027 最新）](https://go.tinyfernpot.garden/guide/gemini-api-user-location-not-supported.html)**
 
 ## 报错含义
 
@@ -41,6 +41,6 @@
 
 Claude 账号需自备，限 Anthropic 支持的国家/地区使用。
 
-👉 官网：https://m.mingfeng-mall.xyz/?utm_source=github&utm_medium=guide · 完整版文章：https://m.mingfeng-mall.xyz/guide/gemini-api-user-location-not-supported.html
+👉 官网：https://go.tinyfernpot.garden/?utm_source=github&utm_medium=guide · 完整版文章：https://go.tinyfernpot.garden/guide/gemini-api-user-location-not-supported.html
 
 [← 返回指南目录](README.md) · [返回仓库首页](../README.md)
