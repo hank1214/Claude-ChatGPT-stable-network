@@ -2,7 +2,7 @@
 
 > 调用 OpenAI API 返回 403「Country, region, or territory not supported」、错误码 unsupported_country_region_territory？讲清报错含义、官方支持地区名单在哪看，以及人在支持地区却仍报错时最常见的几种原因：服务器地域、代理没作用到程序、分流漏掉 api.openai.com、IPv6 直连。
 >
-> 这是精简版。**完整图文版（含常见问题与更多步骤）：[OpenAI API 报错「unsupported_country_region_territory」是什么意思？403 原因与排查（2027 最新）](https://m.mingfeng-mall.xyz/guide/openai-api-unsupported-country.html)**
+> 这是精简版。**完整图文版（含常见问题与更多步骤）：[OpenAI API 报错「unsupported_country_region_territory」是什么意思？403 原因与排查（2027 最新）](https://go.tinyfernpot.garden/guide/openai-api-unsupported-country.html)**
 
 ## 报错含义
 
@@ -41,6 +41,6 @@
 
 Claude 账号需自备，限 Anthropic 支持的国家/地区使用。
 
-👉 官网：https://m.mingfeng-mall.xyz/?utm_source=github&utm_medium=guide · 完整版文章：https://m.mingfeng-mall.xyz/guide/openai-api-unsupported-country.html
+👉 官网：https://go.tinyfernpot.garden/?utm_source=github&utm_medium=guide · 完整版文章：https://go.tinyfernpot.garden/guide/openai-api-unsupported-country.html
 
 [← 返回指南目录](README.md) · [返回仓库首页](../README.md)
