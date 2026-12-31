@@ -2,7 +2,7 @@
 
 > Gemini CLI 怎么安装和登录？Node.js 版本要求、npm 安装命令、Google 账号 / API Key / Vertex AI 三种认证方式，国内终端代理和 TUN 设置，以及登录卡住、地区不支持、429 等常见问题处理。
 >
-> 这是精简版。**完整图文版（含常见问题与更多步骤）：[Gemini CLI 安装教程：npm 一行命令安装、Google 账号登录、API Key 配置与国内代理设置](https://m.mingfeng-mall.xyz/guide/gemini-cli-anzhuang-jiaocheng.html)**
+> 这是精简版。**完整图文版（含常见问题与更多步骤）：[Gemini CLI 安装教程：npm 一行命令安装、Google 账号登录、API Key 配置与国内代理设置](https://go.tinyfernpot.garden/guide/gemini-cli-anzhuang-jiaocheng.html)**
 
 ## 安装
 
@@ -39,6 +39,6 @@
 
 Claude 账号需自备，限 Anthropic 支持的国家/地区使用。
 
-👉 入口（发布页）：https://go.yqlink.top:8443/go/ · 完整版文章：https://m.mingfeng-mall.xyz/guide/gemini-cli-anzhuang-jiaocheng.html
+👉 入口（发布页）：https://go.yqlink.top:8443/go/ · 完整版文章：https://go.tinyfernpot.garden/guide/gemini-cli-anzhuang-jiaocheng.html
 
 [← 返回指南目录](README.md) · [返回仓库首页](../README.md)
