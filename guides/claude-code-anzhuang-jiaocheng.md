@@ -2,7 +2,7 @@
 
 > Claude Code 怎么安装？Windows PowerShell 运行 irm https://claude.ai/install.ps1 | iex、macOS / Linux 运行 install.sh、npm 安装三种方式逐步讲，并解决安装脚本下载超时、claude 不是内部命令、登录卡住等国内常见问题。
 >
-> 这是精简版。**完整图文版（含常见问题与更多步骤）：[Claude Code 安装教程：Windows、macOS、Linux 一行命令安装与国内网络超时处理](https://m.mingfeng-mall.xyz/guide/claude-code-anzhuang-jiaocheng.html)**
+> 这是精简版。**完整图文版（含常见问题与更多步骤）：[Claude Code 安装教程：Windows、macOS、Linux 一行命令安装与国内网络超时处理](https://go.tinyfernpot.garden/guide/claude-code-anzhuang-jiaocheng.html)**
 
 ## 安装命令
 
@@ -44,6 +44,6 @@
 
 Claude 账号需自备，限 Anthropic 支持的国家/地区使用。
 
-👉 入口（发布页）：https://go.yqlink.top:8443/go/ · 完整版文章：https://m.mingfeng-mall.xyz/guide/claude-code-anzhuang-jiaocheng.html
+👉 入口（发布页）：https://go.yqlink.top:8443/go/ · 完整版文章：https://go.tinyfernpot.garden/guide/claude-code-anzhuang-jiaocheng.html
 
 [← 返回指南目录](README.md) · [返回仓库首页](../README.md)
