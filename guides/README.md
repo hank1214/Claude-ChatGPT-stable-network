@@ -25,6 +25,6 @@
 | [OpenAI API 报错「unsupported_country_region_territory」是什么意思？403 原因与排查（2027 最新）](openai-api-unsupported-country.md) | 调用 OpenAI API 返回 403「Country, region, or territory not supported」、错误码 unsupported_country_region_territory |
 | [Gemini API 报错「User location is not supported for the API use」是什么意思？原因与排查（2027 最新）](gemini-api-user-location-not-supported.md) | 调用 Gemini API、Gemini CLI 或 AI Studio 时提示 User location is not supported for the API use（400 FAILED_PRECONDITION） |
 
-更多指南：https://m.mingfeng-mall.xyz/guide/
+更多指南：https://go.tinyfernpot.garden/guide/
 
 [← 返回仓库首页](../README.md)
