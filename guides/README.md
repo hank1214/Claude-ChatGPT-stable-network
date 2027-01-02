@@ -4,6 +4,7 @@
 
 | 指南 | 解决什么问题 |
 |---|---|
+| [台湾区 App Store 里的 AI 订阅价格（2027 年 1 月）：ChatGPT、Claude、Gemini 各多少钱](taiwan-app-store-ai-dingyue-jiage.md) | 台湾区 Apple ID 在 App 里订 ChatGPT、Claude、Gemini 要多少新台币 |
 | [IP 纯净度怎么检测？ippure、ping0 结果逐项看懂，AI 用户该看哪几项](ip-chunjingdu-jiance.md) | IP 纯净度检测怎么做、结果怎么看 |
 | [谷歌账号地区怎么查、怎么改？Gemini 提示不支持所在地区的处理方法](guge-zhanghao-gai-diqu.md) | Gemini 提示「目前不支持你所在的地区」、Antigravity 或 Gemini Code Assist 提示账号不符合条件 |
 | [ChatGPT、Codex 会封号吗？封号常见原因、申诉邮件怎么写与日常预防](chatgpt-codex-fenghao-shensu.md) | ChatGPT、Codex 账号被停用（deactivated）是什么原因 |
